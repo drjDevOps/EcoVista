@@ -4,13 +4,13 @@ import { motion, AnimatePresence } from "framer-motion";
 import {
   LayoutDashboard, Zap, Sun, Leaf, Brain, Target, DollarSign,
   FileText, Map, Building2, Users, Trophy, Award, Shield, Settings,
-  ChevronLeft, ChevronRight,
+  ChevronLeft, ChevronRight, Rocket,
 } from "lucide-react";
 import { sidebarNavItems } from "@/lib/mock-data";
 
 const iconMap: Record<string, React.ComponentType<any>> = {
   LayoutDashboard, Zap, Sun, Leaf, Brain, Target, DollarSign,
-  FileText, Map, Building2, Users, Trophy, Award, Shield, Settings,
+  FileText, Map, Building2, Users, Trophy, Award, Shield, Settings, Rocket,
 };
 
 interface SidebarProps {

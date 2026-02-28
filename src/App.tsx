@@ -15,6 +15,7 @@ import Finance from "./pages/Finance";
 import Reports from "./pages/Reports";
 import Roadmap from "./pages/Roadmap";
 import Community from "./pages/Community";
+import MissionControl from "./pages/MissionControl";
 import ComingSoon from "./pages/ComingSoon";
 import NotFound from "./pages/NotFound";
 
@@ -39,6 +40,7 @@ const App = () => (
           <Route path="/reports" element={<Reports />} />
           <Route path="/roadmap" element={<Roadmap />} />
           <Route path="/community" element={<Community />} />
+          <Route path="/mission-control" element={<MissionControl />} />
           <Route path="/projects" element={<ComingSoon title="Campus Projects" breadcrumb="Planning · Projects" />} />
           <Route path="/leaderboard" element={<ComingSoon title="Leaderboard" breadcrumb="Engagement · Rankings" />} />
           <Route path="/challenges" element={<ComingSoon title="Eco Challenges" breadcrumb="Engagement · Challenges" />} />

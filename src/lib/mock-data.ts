@@ -85,6 +85,7 @@ export const quickActions = [
 export const sidebarNavItems = {
   main: [
     { label: "Dashboard", icon: "LayoutDashboard", route: "/dashboard" },
+    { label: "Mission Control", icon: "Rocket", route: "/mission-control" },
     { label: "Energy Monitoring", icon: "Zap", route: "/energy" },
     { label: "Renewable Energy", icon: "Sun", route: "/renewables" },
     { label: "Carbon Tracking", icon: "Leaf", route: "/carbon" },
