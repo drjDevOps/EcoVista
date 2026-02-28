@@ -6,6 +6,15 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
+import Energy from "./pages/Energy";
+import Renewables from "./pages/Renewables";
+import Carbon from "./pages/Carbon";
+import Insights from "./pages/Insights";
+import KPIs from "./pages/KPIs";
+import Finance from "./pages/Finance";
+import Reports from "./pages/Reports";
+import Roadmap from "./pages/Roadmap";
+import Community from "./pages/Community";
 import ComingSoon from "./pages/ComingSoon";
 import NotFound from "./pages/NotFound";
 
@@ -21,16 +30,16 @@ const App = () => (
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
           <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/energy" element={<ComingSoon title="Energy Monitoring" breadcrumb="Energy · Live" />} />
-          <Route path="/renewables" element={<ComingSoon title="Renewable Energy" breadcrumb="Renewables · Solar & Wind" />} />
-          <Route path="/carbon" element={<ComingSoon title="Carbon Tracking" breadcrumb="Carbon · Emissions" />} />
-          <Route path="/insights" element={<ComingSoon title="AI Insights" breadcrumb="AI · Recommendations" />} />
-          <Route path="/kpis" element={<ComingSoon title="Sustainability KPIs" breadcrumb="KPIs · Metrics" />} />
-          <Route path="/finance" element={<ComingSoon title="Cost & Finance" breadcrumb="Finance · Overview" />} />
-          <Route path="/reports" element={<ComingSoon title="Reports" breadcrumb="Reports · Generator" />} />
-          <Route path="/roadmap" element={<ComingSoon title="Net-Zero Roadmap" breadcrumb="Planning · Roadmap" />} />
+          <Route path="/energy" element={<Energy />} />
+          <Route path="/renewables" element={<Renewables />} />
+          <Route path="/carbon" element={<Carbon />} />
+          <Route path="/insights" element={<Insights />} />
+          <Route path="/kpis" element={<KPIs />} />
+          <Route path="/finance" element={<Finance />} />
+          <Route path="/reports" element={<Reports />} />
+          <Route path="/roadmap" element={<Roadmap />} />
+          <Route path="/community" element={<Community />} />
           <Route path="/projects" element={<ComingSoon title="Campus Projects" breadcrumb="Planning · Projects" />} />
-          <Route path="/community" element={<ComingSoon title="Community" breadcrumb="Engagement · Community" />} />
           <Route path="/leaderboard" element={<ComingSoon title="Leaderboard" breadcrumb="Engagement · Rankings" />} />
           <Route path="/challenges" element={<ComingSoon title="Eco Challenges" breadcrumb="Engagement · Challenges" />} />
           <Route path="/admin" element={<ComingSoon title="Admin Panel" breadcrumb="System · Admin" />} />
