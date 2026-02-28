@@ -17,6 +17,11 @@ import Roadmap from "./pages/Roadmap";
 import Community from "./pages/Community";
 import MissionControl from "./pages/MissionControl";
 import ComingSoon from "./pages/ComingSoon";
+import Projects from "./pages/Projects";
+import Leaderboard from "./pages/Leaderboard";
+import Challenges from "./pages/Challenges";
+import Admin from "./pages/Admin";
+import Settings from "./pages/Settings";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -41,11 +46,11 @@ const App = () => (
           <Route path="/roadmap" element={<Roadmap />} />
           <Route path="/community" element={<Community />} />
           <Route path="/mission-control" element={<MissionControl />} />
-          <Route path="/projects" element={<ComingSoon title="Campus Projects" breadcrumb="Planning · Projects" />} />
-          <Route path="/leaderboard" element={<ComingSoon title="Leaderboard" breadcrumb="Engagement · Rankings" />} />
-          <Route path="/challenges" element={<ComingSoon title="Eco Challenges" breadcrumb="Engagement · Challenges" />} />
-          <Route path="/admin" element={<ComingSoon title="Admin Panel" breadcrumb="System · Admin" />} />
-          <Route path="/settings" element={<ComingSoon title="Settings" breadcrumb="System · Settings" />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/leaderboard" element={<Leaderboard />} />
+          <Route path="/challenges" element={<Challenges />} />
+          <Route path="/admin" element={<Admin />} />
+          <Route path="/settings" element={<Settings />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
